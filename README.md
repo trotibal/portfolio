@@ -1,4 +1,4 @@
-# Dragos Ilie ? Software Engineer Portfolio
+# Dragos Ilie - Software Engineer Portfolio
 
 A responsive personal portfolio presenting my commercial engineering work, experience and independent product, Market Atlas.
 
@@ -10,12 +10,12 @@ Next.js App Router, React, TypeScript and Tailwind CSS. Most of the site renders
 
 ## Architecture
 
-- `app/` ? route composition, metadata and global design tokens.
-- `components/sections/` ? focused sections for projects, experience, skills and contact.
-- `components/portfolio-ui.tsx` ? shared screenshot, heading and technology-tag components.
-- `lib/data.ts` ? typed portfolio content and case studies.
-- `public/` ? portfolio imagery and downloadable CV.
-- `tests/` ? desktop and mobile Playwright checks, including automated accessibility checks.
+- `app/` - route composition, metadata and global design tokens.
+- `components/sections/` - focused sections for projects, experience, skills and contact.
+- `components/portfolio-ui.tsx` - shared screenshot, heading and technology-tag components.
+- `lib/data.ts` - typed portfolio content and case studies.
+- `public/` - portfolio imagery and downloadable CV.
+- `tests/` - desktop and mobile Playwright checks, including automated accessibility checks.
 
 The site uses semantic landmarks, keyboard navigation, visible focus, responsive images and reduced-motion preferences.
 
