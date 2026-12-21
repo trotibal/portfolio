@@ -1,4 +1,5 @@
 import { Arrow, Phone, SectionHeading, Shot, Tag, shell } from "@/components/portfolio-ui";
+import { DesignWorkflowPreview } from "@/components/DesignWorkflowPreview";
 import { projects } from "@/lib/data";
 
 export function ClientWork() {
@@ -47,6 +48,8 @@ export function ClientWork() {
                     <p className="mt-3 max-w-[70%] font-mono text-xs text-muted">{project.caption}</p>
                   ) : null}
                 </div>
+              ) : project.preview === "design-workflow" ? (
+                <DesignWorkflowPreview title={project.highlight.value} caption={project.highlight.label} />
               ) : (
                 <div className="flex aspect-[16/10] flex-col justify-end rounded-xl bg-navy p-8 text-white">
                   <p className="font-serif text-7xl tracking-tight text-peach sm:text-8xl">{project.highlight.value}</p>

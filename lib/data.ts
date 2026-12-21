@@ -95,6 +95,7 @@ export type Project = {
   image?: string;
   mobile?: string;
   caption?: string;
+  preview?: "design-workflow";
   brands?: { name: string; desktop: string; mobile: string }[];
   links: { label: string; href: string }[];
 };
@@ -198,7 +199,7 @@ export const projects: Project[] = [
   {
     name: "Marine Institute",
     context: "Irish state marine agency",
-    highlight: { value: "Figma", label: "to a WordPress component system editors control" },
+    highlight: { value: "AI + Figma", label: "From designs to a WordPress component system editors control." },
     points: [
       "Rebuilt the WordPress theme as a component system matched to the Figma designs at mobile, tablet and desktop widths: a header with click-to-open mega-menus, heroes, card grids with mobile carousels, galleries, side navigation and a notice carousel with pause, dots and keyboard control.",
       "Gave editors control without developer changes through ACF block options: a colour skin per section, button colours, two to five cards per row, header variants, image focal points and spacing.",
@@ -206,8 +207,7 @@ export const projects: Project[] = [
       "Resolved two WCAG review rounds: colour contrast, target size, unique ids, focus rings and keyboard-focusable scroll regions.",
     ],
     stack: ["WordPress/ACF", "Sass", "Playwright", "Figma", "Accessibility"],
-    image: "/work/marine-institute.jpg",
-    mobile: "/work/marine-institute-m.jpg",
+    preview: "design-workflow",
     links: [],
   },
   {
